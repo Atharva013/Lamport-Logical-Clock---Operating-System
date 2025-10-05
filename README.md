@@ -5,22 +5,18 @@ This project is a web-based simulation of Lamport’s Logical Clock Algorithm, w
 It helps visualize how logical timestamps are assigned and updated when events occur or messages are passed between distributed nodes.
 
 
-⚙️ Features
+⚙️ Features:
 
 🧩 Simulates Lamport Clock Algorithm — shows how logical timestamps synchronize across processes.
-
 📡 Message Passing Visualization — clearly displays send/receive event ordering.
-
 💾 MongoDB Integration — stores simulation logs, timestamps, and process events in MongoDB (via Compass).
-
 🌐 Interactive Web UI — built using HTML, CSS, and JavaScript for a smooth user experience.
-
 🚀 Flask Backend API — handles simulation logic and communication with the database.
-
 📊 Real-time Event Updates — visualize Lamport time increments as events occur.
 
 
-🧠 Tech Stack
+
+🧠 Tech Stack:
 
 Component	Technology
 Frontend	HTML, CSS, JavaScript
@@ -30,7 +26,7 @@ Logic	    Lamport Clock Simulation Algorithm
 Tools	    MongoDB Compass, Postman (for testing APIs)
 
 
-🧩 How It Works
+🧩 How It Works:
 
 1) Each process maintains a logical clock.
 2) When an event occurs, the clock is incremented.
