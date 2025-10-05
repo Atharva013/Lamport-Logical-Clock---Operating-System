@@ -1,0 +1,19 @@
+/* frontend/style.css */
+body { font-family: Inter, Arial, sans-serif; background:#0b1220; color:#e6eef8; margin:0; padding:24px; }
+.container { max-width:1000px; margin:0 auto; }
+h1 { color:#7dd3fc; }
+.controls { margin:12px 0; }
+.controls label { margin-right:12px; }
+button { background:#06b6d4; border:none; padding:8px 12px; border-radius:6px; color:#042027; cursor:pointer; margin-right:6px; }
+button:hover { filter:brightness(.95); }
+
+.lane-container { display:flex; gap:12px; margin-top:18px; overflow:auto; }
+.lane { background:#071028; padding:10px; border-radius:8px; min-width:180px; box-shadow:0 6px 18px rgba(0,0,0,0.5); }
+.lane-title { font-weight:700; margin-bottom:8px; color:#a7f3d0; }
+
+.event { padding:6px 8px; margin-bottom:6px; border-radius:6px; font-size:13px; display:inline-block; }
+.event.internal { background:#334155; color:#c7e1ff; }
+.event.send { background:#fef3c7; color:#0f172a; }
+.event.receive { background:#fde68a; color:#052e16; }
+
+pre { background:#021024; padding:12px; border-radius:8px; color:#bde0ff; overflow:auto; max-height:320px; }

@@ -1,0 +1,29 @@
+<!-- frontend/index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Lamport Logical Clock Simulator</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🕒 Lamport Logical Clock Simulator</h1>
+
+    <div class="controls">
+      <label>Processes: <input id="processes" type="number" min="2" value="3" /></label>
+      <label>Rounds: <input id="rounds" type="number" min="1" value="5" /></label>
+      <button id="runBtn">Run Simulation</button>
+      <button id="historyBtn">Show History</button>
+    </div>
+
+    <div id="meta"></div>
+    <div id="lanes"></div>
+
+    <h3>Raw JSON</h3>
+    <pre id="output"></pre>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
